@@ -16,11 +16,6 @@ scp /opt/outline/persisted-state/shadowbox_config.json user@NEW_SERVER_IP:/opt/o
 4. Go to the website of your user domain name and point it to the new IP.
 ![image](https://github.com/emohandesi/OutlineKeyGenerator/assets/76447346/0bf5c644-1c05-4bdd-97cd-06ccb58c6ed0)
 # Using the New Server in Outline Manager
-Use the new server's IP in the API URL when you want to use the server on the Outline Manager app. The following shows an example of how to do it.
-
-Old Server URL: `{"apiUrl":"https://OLD_SERVER_IP:OLD_SERVER_PORT/x0aHf-RnGMxrCQUDA","certSha256":"41EF5E0CD74697CBE65471257814BF8212FB7D00B87E1F25841A3951"}`
-
-New Server URL: `{"apiUrl":"https://NEW_SERVER_IP:OLD_SERVER_PORT/x0aHf-RnGMxrCQUDA","certSha256":"41EF5E0CD74697CBE65471257814BF8212FB7D00B87E1F25841A3951"}`
-
+Use the access string that was generated when creating the new Outline server.
 # References
 1. https://github.com/Jigsaw-Code/outline-server/issues/384

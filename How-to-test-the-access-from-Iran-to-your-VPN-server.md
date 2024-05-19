@@ -1,13 +1,6 @@
-1. Create a simple index.htm file on your VPN server. The following is a sample content for it.
+1. Create a simple index.htm file on your VPN server by running the following command which creates the file and adds a sample content to it.
 ```
-<html>
-<head>
-<title>Test Page</title>
-</head>
-<body>
-You viewed the page.
-</body>
-</html>
+echo "<html> <head> <title>Test Page</title> </head> <body> You viewed the page.  </body> </html>" > index.htm
 ```
 2. Run an HTTP server on your server.
 ```

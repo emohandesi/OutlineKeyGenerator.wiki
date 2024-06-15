@@ -35,6 +35,6 @@ You viewed the page.
 </html>
 * Closing connection 0
 ```
-4. Go to https://check-host.net/, enter your server's IP address in the search box, and click the `HTTP` button. If the results show OK for the Iranian cities, it means your server is accessible in Iran. If the results show OK for cities in other countries, but not OK for all or some cities in Iran, then it means the server is blocked in some or all ISPs in Iran and you need to use another IP for your server.
+4. Go to https://check-host.net/, enter your server's IP address in the search box, and click the `HTTP` button. If the results show OK for the Iranian cities, it means your server is accessible in Iran. If the results show OK for cities in other countries, but not OK for all or some cities in Iran, then it means the server is blocked in some or all ISPs in Iran and you need to use another IP for your server. In addition, test the server in https://www.host-tracker.com/en/ic/check-http which uses 16 Iranian agents, by picking `Iran` from the drop-down list there.
 
 ![image](https://github.com/emohandesi/OutlineKeyGenerator/assets/76447346/dfaefa63-3014-4565-b20c-2c520f4c4a1f)
